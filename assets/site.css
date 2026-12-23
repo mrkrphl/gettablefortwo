@@ -345,6 +345,8 @@ footer nav a:hover { background: rgba(255, 255, 255, .6); }
   .split .phone { width: 300px; }
   .hand-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
   .ticket { padding: 72px 48px 56px; }
+  .ticket .lede { margin-left: auto; margin-right: auto; }
+  .ticket .cta { justify-items: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -382,3 +384,79 @@ footer nav a:hover { background: rgba(255, 255, 255, .6); }
 }
 .tags { isolation: isolate; }
 @media (min-width: 960px) { .tags { height: 300px; margin-top: 0; } .tag { font-size: 18px; } .tag.t2 { top: 120px; } .tag.t3 { top: 220px; } }
+
+/* ---------- marketing additions: steps, screens, FAQ, footer ---------- */
+
+#how, #pictures, #table, #hands, #testers, #faq, #company { scroll-margin-top: 16px; }
+
+.bar nav a.nav-wide { display: none; }
+.bar nav a { padding: 10px 8px; font-size: 14px; }
+.brand { font-size: 14px; }
+@media (min-width: 720px) {
+  .bar nav a { padding: 10px 12px; font-size: 15px; }
+  .brand { font-size: 15px; }
+}
+@media (min-width: 900px) {
+  .bar nav a.nav-wide { display: inline-block; }
+}
+
+/* three steps */
+.howto { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 14px; }
+.step {
+  position: relative;
+  background: var(--glass); border-radius: var(--r-xl);
+  padding: 24px 22px 26px;
+  box-shadow: var(--shadow), var(--rim);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+.step .num {
+  display: block;
+  font: italic 700 42px/1 var(--title);
+  color: var(--rose);
+  opacity: .95;
+}
+.step:nth-child(2) .num { color: var(--periwinkle); }
+.step:nth-child(3) .num { color: var(--mint); }
+.step h3 { margin-top: 12px; font-size: 26px; line-height: 1.15; }
+.step p { margin-top: 8px; color: var(--muted); }
+.step b { color: var(--ink); font-weight: 700; }
+
+/* real screens strip */
+.gallery-wrap { margin-top: 32px; }
+.gallery {
+  list-style: none; margin: 0; padding: 4px var(--pad) 20px;
+  display: flex; gap: 16px; overflow-x: auto;
+  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.gallery::-webkit-scrollbar { display: none; }
+.shot { flex: 0 0 auto; width: 210px; scroll-snap-align: center; text-align: center; }
+.shot .phone { width: 100%; padding: 6px; border-radius: 32px; }
+.shot .phone img { border-radius: 26px; aspect-ratio: 720 / 1558; object-fit: cover; }
+.shot p { margin-top: 12px; font-size: 14px; color: var(--muted); }
+
+/* FAQ on the home page */
+.block .intro a, .home-faq a { color: #5b3fa6; font-weight: 700; text-underline-offset: 3px; }
+.faq-block { padding-top: 8px; }
+.home-faq { max-width: 760px; margin: 32px auto 0; }
+.home-faq summary { font-size: 17px; line-height: 1.35; }
+.home-faq details > div { color: var(--muted); }
+.home-faq details > div strong { color: var(--ink); }
+
+/* footer with the standing note */
+footer .wrap { align-items: flex-start; }
+.foot-brand { display: grid; gap: 4px; }
+.foot-note { font-size: 14px; }
+footer nav { flex-wrap: wrap; }
+
+@media (min-width: 720px) {
+  .howto { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .gallery-wrap { max-width: var(--wrap); margin-left: auto; margin-right: auto; padding: 0 var(--pad); }
+  .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 22px; padding: 6px 0 0; overflow: visible; }
+  .shot { width: auto; scroll-snap-align: none; }
+  .shot .phone { max-width: 230px; margin: 0 auto; }
+}
+@media (min-width: 960px) {
+  .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+  .shot p { font-size: 15px; }
+}

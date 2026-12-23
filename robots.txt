@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gettablefortwo.vercel.app/sitemap.xml
