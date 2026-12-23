@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Privacy · Table for Two™</title>
+<meta name="description" content="How Table for Two™ handles your photos, your table code and your settings. No accounts, no analytics, no ads.">
+<meta name="theme-color" content="#241b53">
+<link rel="canonical" href="https://mrkrphl.github.io/gettablefortwo/privacy/">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/gelasio-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></symbol>
+  <symbol id="jig" viewBox="0 0 100 100"><path d="M20 20H40C40 20 36 12 42 7C46 3 54 3 58 7C64 12 60 20 60 20H80V40C80 40 88 36 93 42C97 46 97 54 93 58C88 64 80 60 80 60V80H60C60 80 64 72 58 67C54 63 46 63 42 67C36 72 40 80 40 80H20V60C20 60 12 64 7 58C3 54 3 46 7 42C12 36 20 40 20 40Z"/></symbol>
+</svg>
+
+<header class="sky page-sky">
+  <div class="stars" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg>
+    <svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg>
+    <svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg>
+    <svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg>
+  </div>
+  <svg class="piece a" viewBox="0 0 100 100" aria-hidden="true"><use href="#jig"/></svg>
+  <svg class="piece b" viewBox="0 0 100 100" aria-hidden="true"><use href="#jig"/></svg>
+  <svg class="piece c" viewBox="0 0 100 100" aria-hidden="true"><use href="#jig"/></svg>
+
+  <div class="wrap bar">
+    <a class="brand" href="../"><img src="../assets/img/icon-96.png" width="34" height="34" alt=""> Table for Two™</a>
+    <nav aria-label="Site">
+      <a href="../support/">Support</a>
+      <a href="./" aria-current="page">Privacy</a>
+    </nav>
+  </div>
+
+  <div class="wrap" id="main">
+    <span class="caps">Privacy</span>
+    <h1>what stays<br>on your table</h1>
+    <p class="lede">The short version: no accounts, no analytics, no ads. Your photos and your settings stay on your device, and the relay that connects two players keeps nothing.</p>
+  </div>
+</header>
+
+<main class="doc">
+  <div class="wrap">
+    <article class="sheet">
+      <p class="meta">Last updated: 23 December 2026 · Applies to Table for Two™ for iPhone and Android, and to this website.</p>
+
+      <h2>1. What stays on your device</h2>
+      <p>Table for Two does not ask you to make an account. There is nothing to sign in to.</p>
+      <p>These are saved on your device only:</p>
+      <ul>
+        <li>your <strong>hand</strong>: the name, cursor shape, colour and trail you chose;</li>
+        <li>your settings for sound, music and touch feedback;</li>
+        <li>whether you have seen the gentle how-to hint;</li>
+        <li>how many tables you have finished.</li>
+      </ul>
+      <p>The app keeps no copy of a half-finished puzzle. Deleting the app deletes everything listed above.</p>
+      <p>The five built-in pictures are painted by the app on your device. No picture is downloaded.</p>
+
+      <h2>2. Your photos</h2>
+      <p>When you choose <em>Your photo</em>, the app opens your phone's own photo picker (the system picker on Android and iPhone). The app only receives the one photo you pick. It does not get access to the rest of your library, and on iPhone it does not ask for photo-library permission at all.</p>
+      <p>The photo is turned into a picture of at most 1500 pixels on its longest edge and cropped to 4:3. On iPhone the copy has its location and camera details (EXIF) removed. A temporary copy is kept on your device while you play and is not sent to us. We do not run a server that stores photos.</p>
+      <div class="callout"><strong>Playing with a friend on your own photo?</strong> The player who creates the table sends the other player a resized, cropped JPEG copy of that photo, so you both build the same picture. It goes straight between your two devices on your Wi-Fi, or through the relay described below, and it is not stored. Every round uses one photo, so pick one you are happy to share.</div>
+
+      <h2>3. Playing with a friend</h2>
+      <p><strong>Table code.</strong> One player creates a table and gets a short table code. The other player enters it. The code is the only thing you need to exchange; there are no friend lists or contacts access.</p>
+      <p><strong>On the same Wi-Fi.</strong> The game first tries to connect your two devices directly over your local network. Allow local network access if your phone asks. Nothing leaves your Wi-Fi this way.</p>
+      <p><strong>Over the internet.</strong> The game also opens a private room on our relay (a Cloudflare Worker at <code>tft-relay.sked-paeng.workers.dev</code>). The relay pairs the two players who share a code and passes their messages along, like a phone line. It writes nothing to storage: the room exists only while the two connections are open. A random key, made fresh for each table, proves a device is the same one reconnecting; it is not a user ID.</p>
+      <p>Cloudflare, the relay's hosting provider, processes connection data such as IP addresses to deliver the service. We do not see or keep it.</p>
+      <p>During a round, the other player sees what the table needs: your hand (name, cursor shape, colour, trail), your cursor and moves, and the photo if you chose one.</p>
+
+      <h2>4. What this app never does</h2>
+      <ul>
+        <li>No accounts, profiles or contact lists.</li>
+        <li>No analytics, crash reporting, advertising or third-party tracking SDKs.</li>
+        <li>No selling or sharing of personal data, because we do not collect any.</li>
+      </ul>
+      <p>That is why the App Store privacy label reads <strong>Data Not Collected</strong>.</p>
+
+      <h2>5. This website</h2>
+      <p>This is a plain, static site served by GitHub Pages. It sets no cookies, and it has no analytics, pixels or ads. Its fonts are stored on the site itself, so the page does not call Google or any font service. GitHub (Microsoft) handles basic request data such as your IP address and browser to deliver the pages; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</p>
+      <p><strong>The Android testers sign-up.</strong> Both "Join the Android test" buttons open a Google Form on Google's site. Google collects what you submit there: your Google account email (the form requires sign-in), and anything optional you type, such as your name and phone model. We use those answers only to invite you to test the Android build and to follow up about the test. Google's own <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a> applies to the form and to Google Groups. If you would rather not use the form, email us using the address below.</p>
+
+      <h2>6. Your choices</h2>
+      <p>To ask a question about this policy, or to ask us to delete an answer you sent through the tester form, email <a href="mailto:mrkrphl0705@gmail.com">mrkrphl0705@gmail.com</a>. We will remove it from our responses.</p>
+
+      <h2>7. Changes</h2>
+      <p>If the app gains a feature that changes any of this, we will update this page and the date at the top before that feature reaches a release. The other half of what the app does lives in <a href="../support/">Support</a>.</p>
+
+      <h2>Who runs it</h2>
+      <p>Table for Two is made by Mark Raphael Sto Domingo, an independent developer in the Philippines. Contact: <a href="mailto:mrkrphl0705@gmail.com">mrkrphl0705@gmail.com</a>.</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Table for Two™ · a co-op jigsaw</span>
+    <nav aria-label="Footer">
+      <a href="../support/">Support</a>
+      <a href="../privacy/">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
