@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "4KJ3FW47M2.app.mrkrphl.dreamtable"
+        ],
+        "components": [
+          {
+            "/": "/f/*"
+          }
+        ]
+      }
+    ]
+  }
+}

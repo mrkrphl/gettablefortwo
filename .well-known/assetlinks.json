@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.mrkrphl.dreamtable",
+      "sha256_cert_fingerprints": [
+        "79:50:6B:AD:05:E6:64:75:A2:36:0F:03:AB:3F:11:F6:E2:EF:56:D2:85:45:D0:19:08:7B:69:BE:42:FC:38:43"
+      ]
+    }
+  }
+]
