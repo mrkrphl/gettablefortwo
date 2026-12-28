@@ -7,7 +7,9 @@
       "namespace": "android_app",
       "package_name": "app.mrkrphl.dreamtable",
       "sha256_cert_fingerprints": [
-        "79:50:6B:AD:05:E6:64:75:A2:36:0F:03:AB:3F:11:F6:E2:EF:56:D2:85:45:D0:19:08:7B:69:BE:42:FC:38:43"
+        "79:50:6B:AD:05:E6:64:75:A2:36:0F:03:AB:3F:11:F6:E2:EF:56:D2:85:45:D0:19:08:7B:69:BE:42:FC:38:43",
+        "B4:51:80:24:4E:14:2D:5E:D8:87:43:CA:DF:AA:13:D1:D4:1B:4F:F5:A6:49:B7:48:EB:95:1B:EF:4C:14:45:2D",
+        "4E:C9:01:0B:66:05:1B:3C:BC:5C:BB:24:68:5E:27:E8:DB:43:DF:4D:1C:7A:EF:EF:AC:D7:53:20:A7:36:D5:90"
       ]
     }
   }
