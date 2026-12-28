@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Privacy · Table for Two™</title>
-<meta name="description" content="How Table for Two™ handles your photos, your table code and your settings. No accounts, no analytics, no ads.">
+<meta name="description" content="How Table for Two™ handles your photos, your table code, your settings and friend accounts. No ads, no analytics, no selling of data.">
 <meta name="theme-color" content="#241b53">
 <link rel="canonical" href="https://gettablefortwo.vercel.app/privacy/">
 <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
@@ -44,18 +44,18 @@
   <div class="wrap" id="main">
     <span class="caps">Privacy</span>
     <h1>what stays<br>on your table</h1>
-    <p class="lede">The short version: no accounts, no analytics, no ads. Your photos and your settings stay on your device, and the relay that connects two players keeps nothing.</p>
+    <p class="lede">Short version: you can play solo and with Tala without an account or internet. An account is only for friends. No ads, no analytics, no selling of data.</p>
   </div>
 </header>
 
 <main class="doc">
   <div class="wrap">
     <article class="sheet">
-      <p class="meta">Last updated: 23 December 2026 · Applies to Table for Two™ for iPhone and Android, and to this website.</p>
+      <p class="meta">Last updated: 28 December 2026 · Applies to Table for Two™ for iPhone and Android, and to this website.</p>
 
       <h2>1. What stays on your device</h2>
-      <p>Table for Two does not ask you to make an account. There is nothing to sign in to.</p>
-      <p>These are saved on your device only:</p>
+      <p>You do not need an account to play. An account is only for friends (section 4).</p>
+      <p>These are saved on your device. If you make an account, your hand is also saved with it (section 4).</p>
       <ul>
         <li>your <strong>hand</strong>: the name, cursor shape, colour and trail you chose;</li>
         <li>your settings for sound, music and touch feedback;</li>
@@ -71,28 +71,57 @@
       <div class="callout"><strong>Playing with a friend on your own photo?</strong> The player who creates the table sends the other player a resized, cropped JPEG copy of that photo, so you both build the same picture. It goes straight between your two devices on your Wi-Fi, or through the relay described below, and it is not stored. Every round uses one photo, so pick one you are happy to share.</div>
 
       <h2>3. Playing with a friend</h2>
-      <p><strong>Table code.</strong> One player creates a table and gets a short table code. The other player enters it. The code is the only thing you need to exchange; there are no friend lists or contacts access.</p>
+      <p><strong>Table code.</strong> One player creates a table and gets a short table code. The other player enters it. The code is the only thing you need to exchange. The app never reads your contacts.</p>
+      <p><strong>Play nearby.</strong> Two phones on the same Wi-Fi can play together without an account. The game goes straight from one phone to the other, not through our servers. The other person sees your hand, not your name. Only the game's own pictures are used, not your photos.</p>
       <p><strong>On the same Wi-Fi.</strong> The game first tries to connect your two devices directly over your local network. Allow local network access if your phone asks. Nothing leaves your Wi-Fi this way.</p>
-      <p><strong>Over the internet.</strong> The game also opens a private room on our relay (a Cloudflare Worker at <code>tft-relay.sked-paeng.workers.dev</code>). The relay pairs the two players who share a code and passes their messages along, like a phone line. It writes nothing to storage: the room exists only while the two connections are open. A random key, made fresh for each table, proves a device is the same one reconnecting; it is not a user ID.</p>
+      <p><strong>Over the internet.</strong> The game also opens a private room on our relay (a Cloudflare Worker at <code>tft-relay.sked-paeng.workers.dev</code>, or <code>tft-relay-four.sked-paeng.workers.dev</code> for tables of up to four). The relay connects the players who share a code and passes their messages along, like a phone line. It writes nothing to storage: the room exists only while the two connections are open. A random key, made fresh for each table, proves a device is the same one reconnecting; it is not a user ID.</p>
       <p>Cloudflare, the relay's hosting provider, processes connection data such as IP addresses to deliver the service. We do not see or keep it.</p>
       <p>During a round, the other player sees what the table needs: your hand (name, cursor shape, colour, trail), your cursor and moves, and the photo if you chose one.</p>
 
-      <h2>4. What this app never does</h2>
+      <h2>4. Friend accounts</h2>
+      <p><strong>Age.</strong> Friend accounts are for ages 13 and up. The app asks your birth month and year to check this. Your answer stays on your phone, is used once, and is not saved. If you can't make an account yet, your phone remembers only that and the date you tried. Where the law requires it, such as in Texas and California, the app asks Apple or Google for your age group instead. We use it only to follow age rules, and it is never sent to our server.</p>
+      <p><strong>What we keep if you make an account</strong></p>
       <ul>
-        <li>No accounts, profiles or contact lists.</li>
-        <li>No analytics, crash reporting, advertising or third-party tracking SDKs.</li>
-        <li>No selling or sharing of personal data, because we do not collect any.</li>
+        <li>From Apple or Google: only an account number that says it is you. We do not keep your email or real name.</li>
+        <li>What you choose: display name, @name, and your hand (cursor shape, colour and trail).</li>
+        <li>Your friends, friend requests, people you blocked, who you muted, and your friend link.</li>
+        <li>While you use it: when you were last online, the table you are at, its picture name, piece count and number of players, and invites and rings.</li>
+        <li>If you allow notifications: your phone's notification address, sent through Apple or Google to reach you.</li>
+        <li>A sign-in pass for your phone (stored scrambled).</li>
       </ul>
-      <p>That is why the App Store privacy label reads <strong>Data Not Collected</strong>.</p>
+      <p>Your photos are not sent to this friends server.</p>
+      <p><strong>How long</strong></p>
+      <ul>
+        <li>Account details: until you delete your account.</li>
+        <li>Sign-in pass: up to 180 days, or until you sign out.</li>
+        <li>Tables, invites and rings: cleared within about two days after they end.</li>
+        <li>Anti-spam counters: about two days at most.</li>
+        <li>Player reports: 90 days from the day they are made, then deleted automatically.</li>
+        <li>Our hosting provider, Cloudflare, can restore the database for up to 7 days, so deleted data can remain in those backups that long.</li>
+      </ul>
+      <p><strong>Reports.</strong> When you report someone, we keep your reason, the date, their display name and @name at that moment, and internal account numbers for both of you. We keep this for 90 days even if they delete their account, so that deleting does not erase a complaint. If you delete your account, your report stays but no longer says who sent it. Anything you type in the reason is kept as written. Players cannot read reports. The developer reads them, with help from an AI assistant that sorts them.</p>
+      <p><strong>Who else handles data.</strong> Cloudflare hosts the server and processes connection data such as IP addresses. Apple or Google handle sign-in and notifications. Vercel hosts the website, including the friend link page. If a friend link opens in a browser, Vercel's request logs can include the link's address and connection data such as the IP address.</p>
 
-      <h2>5. This website</h2>
+      <h2 id="delete">5. Deleting your account</h2>
+      <p>In the app: open your account page and choose Delete account. This is permanent. It removes your account, name, @name, friends, requests, blocks, friend link, tables, invites and notification address.</p>
+      <p>Kept: player reports, for 90 days from the day each was made. A report about you keeps your display name and @name. A report you sent no longer says it was you. Backups clear within 7 days.</p>
+      <p>No app any more? Email <a href="mailto:mrkrphl0705@gmail.com">mrkrphl0705@gmail.com</a> with your @name. We may ask you to show the account is yours.</p>
+
+      <h2>6. What this app never does</h2>
+      <ul>
+        <li>No reading your contacts.</li>
+        <li>No analytics, crash reporting, advertising or third-party tracking SDKs.</li>
+        <li>No selling of your data.</li>
+      </ul>
+
+      <h2>7. This website</h2>
       <p>This is a plain, static site hosted by Vercel. It sets no cookies, and it has no analytics, pixels or ads. Its fonts are stored on the site itself, so the page does not call Google or any font service. Vercel handles basic request data such as your IP address and browser to deliver the pages and to keep the service secure; see the <a href="https://vercel.com/legal/privacy-policy" rel="noopener">Vercel privacy policy</a>.</p>
       <p><strong>The Android testers sign-up.</strong> Both "Join the Android test" buttons open a Google Form on Google's site. Google collects what you submit there: your Google account email (the form requires sign-in), and anything optional you type, such as your name and phone model. We use those answers only to invite you to test the Android build and to follow up about the test. Google's own <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a> applies to the form and to Google Groups. If you would rather not use the form, email us using the address below.</p>
 
-      <h2>6. Your choices</h2>
+      <h2>8. Your choices</h2>
       <p>To ask a question about this policy, or to ask us to delete an answer you sent through the tester form, email <a href="mailto:mrkrphl0705@gmail.com">mrkrphl0705@gmail.com</a>. We will remove it from our responses.</p>
 
-      <h2>7. Changes</h2>
+      <h2>9. Changes</h2>
       <p>If the app gains a feature that changes any of this, we will update this page and the date at the top before that feature reaches a release. The other half of what the app does lives in <a href="../support/">Support</a>.</p>
 
       <h2>Who runs it</h2>
